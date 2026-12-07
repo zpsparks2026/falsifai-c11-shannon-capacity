@@ -13,4 +13,9 @@ The exact Main.lean SHA-256 is `4c0dac8469c0fe1017b83011e07ac89ee2e85ca86d277e93
 
 The proof workflow used the upstream revision `3326aab9a574d33f59ddbee9aefc8f88f1f538ff`, exact pinned emitter and mathlib manifest. The archive audit confirmed that the formal input certificate is byte-identical to the native witness. [Compiler excerpt](verification/compiler-excerpt.log) and [reproduction script](reproduce.sh).
 
-This is machine verification, not independent human certification. The public reproduction wrapper has not itself been run in a fresh checkout.
+This is machine verification, not independent human certification. The public reproduction wrapper has now passed a fresh-checkout CI run; see below.
+
+
+## Public clean-checkout replay — December 7, 2026
+
+The [public GitHub Actions replay](https://github.com/zpsparks2026/falsifai-c11-shannon-capacity/actions/runs/47938510602), job 147045477370, completed successfully from the published repository, with 4,244 build jobs and exactly the three standard axioms for `OddCycle.Certificate.c11LowerBound`. [Actual compiler excerpt](verification/public-replay.log). This is a separate public build, not independent human or registry certification.
