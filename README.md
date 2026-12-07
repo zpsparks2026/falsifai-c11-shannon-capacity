@@ -19,7 +19,7 @@ Run on Linux with Git, Python 3, GNU coreutils and Elan (network access is neede
 bash reproduce.sh
 ```
 
-The script reconstructs the context-tagged certificate and Lean modules from the exact frozen witness, the supplied generator and a pinned public upstream proof framework. No proprietary optimization or falsIF.ai runtime is required. The same generation and build sequence passed in S038; the newly assembled public wrapper has not yet been executed from a clean checkout.
+The script reconstructs the context-tagged certificate and Lean modules from the exact frozen witness, the supplied generator and a pinned public upstream proof framework. No proprietary optimization or falsIF.ai runtime is required. The same generation and build sequence passed in S038; the public wrapper independently rebuilt from a clean checkout in [public CI](https://github.com/zpsparks2026/falsifai-c11-shannon-capacity/actions/runs/47938510602) on December 7, with standard axioms only.
 
 ## Verification boundary
 
