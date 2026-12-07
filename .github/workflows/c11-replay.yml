@@ -1,0 +1,48 @@
+name: C11 public clean-checkout proof replay
+on:
+  push:
+    branches: [main]
+    paths:
+      - "certificate.json"
+      - "lean/**"
+      - "reproduce.sh"
+      - ".github/workflows/c11-replay.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: c11-public-kernel-replay
+  cancel-in-progress: false
+jobs:
+  kernel:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - name: Install digest-pinned Lean 4.36.0
+        run: |
+          set -euo pipefail
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends zstd
+          cd "$RUNNER_TEMP"
+          curl -fL --retry 2 --max-time 180 -o lean.tar.zst https://github.com/leanprover/lean4/releases/download/v4.36.0/lean-4.36.0-linux.tar.zst
+          echo '2b7ab1ed8b92d2e6abfaf41344823b510064dbc9c0260cac73eb496ab2dea6eb  lean.tar.zst' | sha256sum -c -
+          tar --zstd -xf lean.tar.zst
+          echo "$RUNNER_TEMP/lean-4.36.0-linux/bin" >> "$GITHUB_PATH"
+      - name: Rebuild from public repository and audit final theorem
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/public-evidence"
+          TMPDIR="$RUNNER_TEMP/public-evidence" bash reproduce.sh 2>&1 | tee "$RUNNER_TEMP/public-evidence/transcript.log"
+          find "$RUNNER_TEMP/public-evidence" -type d -name evidence -print
+      - name: Retain original public build evidence
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: c11-public-clean-checkout-evidence
+          path: |
+            ${{ runner.temp }}/public-evidence/transcript.log
+            ${{ runner.temp }}/public-evidence/*/evidence/
+          retention-days: 30
