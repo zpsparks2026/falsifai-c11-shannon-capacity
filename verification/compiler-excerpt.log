@@ -1,0 +1,26 @@
+Selected verbatim timestamped lines from S038 GitHub Actions job 146957938251; not the complete log.
+2026-12-07T20:47:53.8213441Z info: Main.lean:88:0: 'OddCycle.Certificate.frozen_cardinality' does not depend on any axioms
+2026-12-07T20:47:53.8214718Z info: Main.lean:89:0: 'OddCycle.Certificate.strict_cardinality_gain' does not depend on any axioms
+2026-12-07T20:47:53.8215854Z info: Main.lean:90:0: 'OddCycle.Certificate.integer_comparison' depends on axioms: [propext]
+2026-12-07T20:47:53.8216937Z info: Main.lean:91:0: 'OddCycle.Certificate.integer_upper_enclosure' depends on axioms: [propext]
+2026-12-07T20:47:53.8218340Z info: Main.lean:92:0: 'OddCycle.Certificate.middle_comparison' depends on axioms: [propext]
+2026-12-07T20:47:53.8219407Z info: Main.lean:93:0: 'OddCycle.Certificate.exists_code' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-07T20:47:53.8220623Z info: Main.lean:94:0: 'OddCycle.Certificate.independence' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-07T20:47:53.8221788Z info: Main.lean:95:0: 'OddCycle.Certificate.root_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-07T20:47:53.8222923Z info: Main.lean:96:0: 'OddCycle.Certificate.record_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-07T20:47:53.8224093Z info: Main.lean:97:0: 'OddCycle.Certificate.strict_root_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-07T20:47:53.8225286Z info: Main.lean:98:0: 'OddCycle.Certificate.c11LowerBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-07T20:47:53.9269145Z Build completed successfully (4244 jobs).
+2026-12-07T20:47:55.8311060Z 'OddCycle.Certificate.frozen_cardinality' does not depend on any axioms
+2026-12-07T20:47:55.8312046Z 'OddCycle.Certificate.strict_cardinality_gain' does not depend on any axioms
+2026-12-07T20:47:55.8312882Z 'OddCycle.Certificate.integer_comparison' depends on axioms: [propext]
+2026-12-07T20:47:55.8313618Z 'OddCycle.Certificate.integer_upper_enclosure' depends on axioms: [propext]
+2026-12-07T20:47:55.8318681Z 'OddCycle.Certificate.middle_comparison' depends on axioms: [propext]
+2026-12-07T20:47:55.8319764Z 'OddCycle.Certificate.exists_code' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-07T20:47:55.8321064Z 'OddCycle.Certificate.independence' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-07T20:47:55.8329373Z 'OddCycle.Certificate.root_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-07T20:47:55.8330247Z 'OddCycle.Certificate.record_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-07T20:47:55.8331145Z 'OddCycle.Certificate.strict_root_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-07T20:47:55.8332072Z 'OddCycle.Certificate.c11LowerBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-07T20:47:55.9742033Z Only standard axioms in audited theorem dependencies.
+2026-12-07T20:47:56.8098377Z SHA256 digest of uploaded artifact zip is 4e855b6c03bae8ef0be8ea01224837fdac92ac9c9262ea82436a5d26368f2b95

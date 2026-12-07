@@ -1,0 +1,37 @@
+{
+  "schema": "c11-s037-s038-public-evidence.v1",
+  "date": "2026-12-07",
+  "n": 11,
+  "dimension": 213,
+  "strict_endpoint": "5.295569593663310722616297328200",
+  "exact_cardinality": "15609924703245339893984806083857259279882332157558635066777799255021926625201087021646621462775492801573546067359710286093618411557986458485991942940970339",
+  "certificate_sha256": "fd5f79d1a7091ed75ffa046fbf13871e4f02d880528bc4ad7e0c2867490e1f05",
+  "certificate_git_blob": "05021dd972f7a6ca4a2f1a9db1c947a1cd3045ab",
+  "computational": {
+    "run": 47903672307,
+    "base_pairs": 45451,
+    "table_pairs": 1609453,
+    "inside_pairs": 284950,
+    "context_tags": 335,
+    "positive_words": 8385,
+    "omitted_zero_words": 138,
+    "negative_controls_dual_rejected": 5,
+    "governor": "observation-only/nonrelease"
+  },
+  "formal": {
+    "run": 47913764817,
+    "job": 146957938251,
+    "source_commit": "d8e47a3a48dfce3deaef59d111bb71c3870be536",
+    "theorem": "OddCycle.Certificate.c11LowerBound",
+    "lean": "4.36.0",
+    "build_jobs": 4244,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "artifact_sha256": "4e855b6c03bae8ef0be8ea01224837fdac92ac9c9262ea82436a5d26368f2b95",
+    "verified": true
+  },
+  "scope": "strict lower bound only; independent human review and global priority not established; public wrapper not yet clean-checkout tested"
+}

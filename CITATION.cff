@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this mathematical supplement, cite it and the upstream works in ATTRIBUTION.md."
+title: "Shannon capacity of C11: 213-coordinate lower bound"
+authors:
+  - family-names: Sparks
+    given-names: Zach
+    affiliation: falsIF.ai
+date-released: 2026-12-07
+url: https://github.com/zpsparks2026/falsifai-c11-shannon-capacity
+type: software
